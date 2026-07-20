@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gabi Lütkenhaus – GML gamaarts | Kontakt</title>
+<meta name="description" content="Interesse an abstrakter Kunst von Gabi Lütkenhaus (GML gamaarts)? Hinterlassen Sie hier Ihre Kontaktdaten.">
+<meta name="theme-color" content="#FAFAF9">
+<link rel="icon" href="logo-removebg-preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+
+  <!-- ===== Linke Spalte (Desktop) / oben (Mobile) ===== -->
+  <div class="col col-art">
+
+    <header class="brand">
+      <p class="brand-name">Gabi Lütkenhaus</p>
+      <p class="brand-sub">GML gamaarts</p>
+    </header>
+
+    <figure class="hero">
+      <img src="hero.jpg" alt="Abstraktes Gemälde von Gabi Lütkenhaus" fetchpriority="high" decoding="async" width="2048" height="1536">
+    </figure>
+
+    <!-- nur Desktop -->
+    <ul class="hero-thumbs" aria-hidden="true">
+      <li><img src="work-1.jpg" alt="" loading="lazy" decoding="async"></li>
+      <li><img src="work-2.jpg" alt="" loading="lazy" decoding="async"></li>
+      <li><img src="work-3.jpg" alt="" loading="lazy" decoding="async"></li>
+      <li><img src="work-4.jpg" alt="" loading="lazy" decoding="async"></li>
+    </ul>
+
+  </div>
+
+  <!-- ===== Rechte Spalte (Desktop) / darunter (Mobile) ===== -->
+  <div class="col col-form">
+
+    <div class="card" id="card">
+
+      <div id="formView">
+        <h1>Schön, dass Ihnen meine Kunst gefällt</h1>
+        <p class="lead">Hinterlassen Sie mir kurz Ihre Kontaktdaten – ich melde mich persönlich bei Ihnen.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="vorname">Vorname <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="vorname" name="vorname" required autocomplete="given-name"
+                     placeholder="Vorname" aria-describedby="err-vorname">
+              <p class="error" id="err-vorname" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="nachname">Nachname <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="nachname" name="nachname" required autocomplete="family-name"
+                     placeholder="Nachname" aria-describedby="err-nachname">
+              <p class="error" id="err-nachname" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">E-Mail <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required inputmode="email" autocomplete="email"
+                   placeholder="ihre@email.de" aria-describedby="err-email">
+            <p class="error" id="err-email" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="telefon">Telefon <span class="req" aria-hidden="true">*</span></label>
+            <input type="tel" id="telefon" name="telefon" required inputmode="tel" autocomplete="tel"
+                   placeholder="0170 1234567" aria-describedby="err-telefon">
+            <p class="error" id="err-telefon" role="alert"></p>
+          </div>
+
+          <div class="field consent">
+            <label class="check" for="einwilligung">
+              <input type="checkbox" id="einwilligung" name="einwilligung" required aria-describedby="err-einwilligung">
+              <span>Ich bin damit einverstanden, dass meine angegebenen Daten zur Kontaktaufnahme gespeichert und verarbeitet werden. Es erfolgt keine Weitergabe an Dritte. <span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <p class="error" id="err-einwilligung" role="alert"></p>
+          </div>
+
+          <!-- Honeypot gegen Spam-Bots -->
+          <input type="checkbox" name="botcheck" id="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+          <button type="submit" class="btn-send" id="submitBtn">
+            <span class="btn-label">Senden</span>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+
+          <p class="error form-error" id="err-form" role="alert"></p>
+        </form>
+      </div>
+
+      <!-- Erfolgs-Ansicht -->
+      <div id="successView" class="success" hidden>
+        <svg class="check" viewBox="0 0 52 52" aria-hidden="true">
+          <circle class="check-circle" cx="26" cy="26" r="23" fill="none"/>
+          <path class="check-mark" fill="none" d="M15 27 l7.5 7.5 L38 19"/>
+        </svg>
+        <h2>Vielen Dank!</h2>
+        <p class="lead">Ich melde mich bald persönlich bei Ihnen.</p>
+
+        <div class="social-mount" id="successSocial"></div>
+
+        <img class="success-logo" src="logo-removebg-preview.png" alt="GML gamaarts Logo" loading="lazy" decoding="async">
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ===== Werke ===== -->
+<section class="section reveal" id="werke" aria-labelledby="werke-title">
+  <h2 id="werke-title">Werke</h2>
+  <ul class="works">
+    <li class="work">
+      <img src="work-1.jpg" alt="Basileia – abstraktes Gemälde" loading="lazy" decoding="async">
+      <p class="work-title">Basileia</p>
+    </li>
+    <li class="work">
+      <img src="work-2.jpg" alt="Fanal – abstraktes Gemälde" loading="lazy" decoding="async">
+      <p class="work-title">Fanal</p>
+    </li>
+    <li class="work">
+      <img src="work-3.jpg" alt="Hiskia – abstraktes Gemälde" loading="lazy" decoding="async">
+      <p class="work-title">Hiskia</p>
+    </li>
+    <li class="work">
+      <img src="work-4.jpg" alt="Jesaja – abstraktes Gemälde" loading="lazy" decoding="async">
+      <p class="work-title">Jesaja</p>
+    </li>
+  </ul>
+</section>
+
+<!-- ===== Über die Künstlerin ===== -->
+<section class="section about reveal" id="ueber" aria-labelledby="ueber-title">
+  <img class="portrait" src="portrait.jpg" alt="Porträt von Gabi Lütkenhaus" loading="lazy" decoding="async">
+  <div class="about-text">
+    <h2 id="ueber-title">Über die Künstlerin</h2>
+    <p>Gabi Lütkenhaus arbeitet unter dem Namen GML gamaarts in ihrem Atelier nähe Frankfurt am Main. In ihren abstrakten Bildern verbindet sie gedeckte Töne mit kräftigen Farben, feinen Schimmer mit rauer Struktur –  oft ergänzt durch Blattgold. Das Element verbindet die Rationalität, das Bodenständige mit der Grenzenlosigkeit, der Unendlichkeit und den Weiten der Fantasie.</p>
+
+    <!-- Quelle der wiederverwendbaren Button-Komponente (wird per JS in die Erfolgs-Ansicht geklont) -->
+    <div class="social-mount" id="socialSource">
+      <a class="social-btn" style="background-image:url('work-1.jpg')"
+         href="https://www.instagram.com/gabi.lue/" target="_blank" rel="noopener">
+        <span class="social-veil"></span>
+        <span class="social-content">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/>
+          </svg>
+          Auf Instagram folgen
+        </span>
+      </a>
+
+      <a class="social-btn" style="background-image:url('work-2.jpg')"
+         href="https://www.gml-gamaarts.com/" target="_blank" rel="noopener">
+        <span class="social-veil"></span>
+        <span class="social-content">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18"/>
+            <path d="M12 3c2.5 2.7 3.8 5.7 3.8 9S14.5 18.3 12 21C9.5 18.3 8.2 15.3 8.2 12S9.5 5.7 12 3z"/>
+          </svg>
+          Zur Website
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p class="footer-brand">Gabi Lütkenhaus · GML gamaarts</p>
+  <nav>
+    <a href="https://www.gml-gamaarts.com/impressum" target="_blank" rel="noopener">Impressum</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://www.gml-gamaarts.com/datenschutz" target="_blank" rel="noopener">Datenschutz</a>
+  </nav>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
